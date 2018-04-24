@@ -8,6 +8,13 @@
 ![Home](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/homePage.PNG)
 ### As you can see all of the buttons and images are centered.. the way I achieved this was by setting a Global Variable $position in the theme.scss to center and was able to reference this variable in all the other pages scss and set everything inside of the <ion-content> tags to text-align = $position. I feel its a nicer way to write the code and also gives the app a simplistic Structured view that's nice for user interaction, I've also set the colour of the button for the news page to red as I felt that it would be the main one the user would press upon opening the app everytime.
 
+## **More Changes**
+![background change](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/backroundChange.PNG)
+![more change](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/showChange.PNG)
+### Added these changes to the global scss to make for a more consistent theme with the app, unfortunately I'm a woeful graphic designer and it just looks slightly bad.. hopefully this at least demonstrates my understanding of these design features at the very least...
+
+## **More improvements to UI**
+![](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/UiImprovements.PNG)
 ***
 
 ## **News Page**
@@ -27,8 +34,3 @@
 ### The idea here was that I would include the a Youtube player for gaming videos in keeping with the theme of the app, simple right? few lines of code they said.... be grand they said..., well I haven't been able to get it to work, maybe I'm hopeless at programming? who knows..? I theorize that possible the native plugin is trying to open the video in the actual Youtube app that a browser can't access. I don't actually know though, that's basically guess work. Here's a screen shot of the error... upon inspection you can see that the native plugin has been installed into the app... if you're reading this and you know the answer please contact me on 0876542301 cheers :)
 ![issues](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/issues.PNG)
 
-***
-## **More Changes**
-![background change](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/backroundChange.PNG)
-![more change](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/showChange.PNG)
-### Added these changes to the global scss to make for a more consistent theme with the app, unfortunately I'm a woeful graphic designer and it just looks slightly bad.. hopefully this at least demonstrates my understanding of these design features at the very least...
