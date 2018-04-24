@@ -13,8 +13,8 @@
 ![more change](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/showChange.PNG)
 ### Added these changes to the global scss to make for a more consistent theme with the app, unfortunately I'm a woeful graphic designer and it just looks slightly bad.. hopefully this at least demonstrates my understanding of these design features at the very least...
 
-## **More improvements to UI**
-![](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/UiImprovements.PNG)
+## **More improvements to UI, added padding and nicer imagery**
+![more improvements](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/moreUI.PNG)
 ***
 
 ## **News Page**
