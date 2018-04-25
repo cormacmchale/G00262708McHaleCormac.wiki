@@ -26,6 +26,8 @@
 ## **Message Board Page**
 ![Message Board](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/messageBoardPage.PNG)
 ### This was my own idea using the information from the labs on storing data. The idea is that you take whatever the user types into the message box and store that as a string in storage when the add button is clicked. Then the next time the user tries to add a message appends it to the string variable but with a "\n" in between. Then by setting white-Space:preline in the scss everytime the compiler encounters the new line character it prints it as you would expect it to appear after that then I used some simple scss properties for the text to make it look nicer and give it more of a message board feel.
+Tried to add a keyboard for when you go to type something into the text bar but again having problems with native plugins
+![keyboard error](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/keyboard.PNG)
 
 ***
 
