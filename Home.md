@@ -31,6 +31,7 @@
 
 ## **Youtube Page**
 ![Youtube Player](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/youtubePage.PNG)
-### The idea here was that I would include the a Youtube player for gaming videos in keeping with the theme of the app, simple right? few lines of code they said.... be grand they said..., well I haven't been able to get it to work, maybe I'm hopeless at programming? who knows..? I theorize that possible the native plugin is trying to open the video in the actual Youtube app that a browser can't access. I don't actually know though, that's basically guess work. Here's a screen shot of the error... upon inspection you can see that the native plugin has been installed into the app... if you're reading this and you know the answer please contact me on 0876542301 cheers :)
 ![issues](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/issues.PNG)
+### The idea here was that I would include the a Youtube player for gaming videos in keeping with the theme of the app, unfortunately this won't work in the ionic lab on chrome but I've enclosed a screenshot of the console and the call is being made for the plugin.. just to keep with the spec of the lab I decided to add the Geolocation plugin and have it display on an action sheet, again not good at graphic design but I enjoyed messing with the UI components.
+
 
