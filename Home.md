@@ -31,19 +31,19 @@
 ### This was my own idea using the information from the labs on storing data. The idea is that you take whatever the user types into the message box and store that as a string in storage when the add button is clicked. Then the next time the user tries to add a message appends it to the string variable but with a "\n" in between. Then by setting white-Space:preline in the scss everytime the compiler encounters the new line character it prints it as you would expect it to appear after that then I used some simple scss properties for the text to make it look nicer and give it more of a message board feel.
 ### Tried to add a keyboard for when you go to type something into the text bar but again having problems with native plugins
 ![keyboard error](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/keyboard.PNG)
-### Again added a card here and more the scss logic into ion-card{} add a much nicer UI for the message board.
+### Again added a card here and moved the scss logic into ion-card{} add a much nicer UI for the message board.
 ![messageCard](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/cardTwo.PNG)
 
 ***
 
 ## **Youtube Page**
+### The idea here was that I would include the a Youtube player for gaming videos in keeping with the theme of the app, unfortunately this won't work in the ionic lab on chrome but I've enclosed a screenshot of the console and the call is being made for the plugin.. just to keep with the spec of the lab I decided to add the Geolocation plugin and have it display on an action sheet, again not good at graphic design but I enjoyed messing with the UI components. 
 ![Youtube Player](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/youtubePage.PNG)
 ![issues](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/issues.PNG)
-### The idea here was that I would include the a Youtube player for gaming videos in keeping with the theme of the app, unfortunately this won't work in the ionic lab on chrome but I've enclosed a screenshot of the console and the call is being made for the plugin.. just to keep with the spec of the lab I decided to add the Geolocation plugin and have it display on an action sheet, again not good at graphic design but I enjoyed messing with the UI components. 
-I just have {{long}} and {{lat}} on the html page and then I call the logic for binding that data to them using the GeoLocation plugin on the button press in the action sheet.
+### I just have {{long}} and {{lat}} on the html page and then I call the logic for binding that data to them using the GeoLocation plugin on the button press in the action sheet.
 ![Geo Plugin](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/geoPlugin.PNG)
 
-Made more changes to this Page.. seperated the two plugins on ion-sildes and added icons for longitude and latitude
+### Made more changes to this Page.. seperated the two plugins on ion-sildes and added icons for longitude and latitude
 ![SeperateSlides](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/addSlide.PNG)
 
 
