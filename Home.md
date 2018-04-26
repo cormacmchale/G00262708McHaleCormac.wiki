@@ -39,7 +39,6 @@ I just have {{long}} and {{lat}} on the html page and then I call the logic for 
 ![Geo Plugin](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/geoPlugin.PNG)
 
 Made more changes to this Page.. seperated the two plugins on ion-sildes and added icons for longitude and latitude
-![icons](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/longlaticon.PNG)
 ![SeperateSlides](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/addSlide.PNG)
 
 
