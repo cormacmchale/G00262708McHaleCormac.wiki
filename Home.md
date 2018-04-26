@@ -20,14 +20,19 @@
 ## **News Page**
 ![News](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/newsPage.PNG)
 ### This was done the way we were showed in the labs... just gets the json data from the ign news api and displays it in a nice formatted manner.
+### Added some nice changes to this page... put the information onto cards as with the colored background this looks much better. I also added a loading screen to stop the User from scrolling through the information while it loads.
 
+![loadscreen](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/loadingScreen.PNG)
+![loadScreenCard](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/loadingScreenTwo.PNG)
 ***
 
 ## **Message Board Page**
 ![Message Board](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/messageBoardPage.PNG)
 ### This was my own idea using the information from the labs on storing data. The idea is that you take whatever the user types into the message box and store that as a string in storage when the add button is clicked. Then the next time the user tries to add a message appends it to the string variable but with a "\n" in between. Then by setting white-Space:preline in the scss everytime the compiler encounters the new line character it prints it as you would expect it to appear after that then I used some simple scss properties for the text to make it look nicer and give it more of a message board feel.
-Tried to add a keyboard for when you go to type something into the text bar but again having problems with native plugins
+### Tried to add a keyboard for when you go to type something into the text bar but again having problems with native plugins
 ![keyboard error](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/keyboard.PNG)
+### Again added a card here and more the scss logic into ion-card{} add a much nicer UI for the message board.
+![messageCard](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/cardTwo.PNG)
 
 ***
 
