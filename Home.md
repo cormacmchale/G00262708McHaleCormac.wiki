@@ -37,6 +37,7 @@ Tried to add a keyboard for when you go to type something into the text bar but 
 ### The idea here was that I would include the a Youtube player for gaming videos in keeping with the theme of the app, unfortunately this won't work in the ionic lab on chrome but I've enclosed a screenshot of the console and the call is being made for the plugin.. just to keep with the spec of the lab I decided to add the Geolocation plugin and have it display on an action sheet, again not good at graphic design but I enjoyed messing with the UI components. 
 I just have {{long}} and {{lat}} on the html page and then I call the logic for binding that data to them using the GeoLocation plugin on the button press in the action sheet.
 ![Geo Plugin](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/geoPlugin.PNG)
+
 Made more changes to this Page.. seperated the two plugins on ion-sildes and added icons for longitude and latitude
 ![icons](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/longlaticon.PNG)
 ![SeperateSlides](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/addSlide.PNG)
