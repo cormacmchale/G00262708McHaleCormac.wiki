@@ -33,7 +33,7 @@
 ![keyboard error](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/keyboard.PNG)
 ### Again added a card here and moved the scss logic into ion-card{} add a much nicer UI for the message board.
 ![messageCard](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/cardTwo.PNG)
-### Finally I've added a feature where the user must agree not to use bad language on the message board screen, if the user selects disagree then I simply run this.navCtrl.popToRoot(); this takes the user back to the root page of the app. this.navCtrl.pop(); would have worked fine aswell as you only have one page loaded on top of the root page. 
+### Finally I've added a feature where the user must agree not to use bad language on the message board screen, if the user selects disagree then I simply run this.navCtrl.popToRoot(); this takes the user back to the root page of the app,  this.navCtrl.pop(); would have worked fine aswell as you only have one page loaded on top of the root page. 
 ![alert](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/lastCommitCode.PNG)
 ![logic](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/lastCommitCode2.PNG) 
 ![view](https://github.com/cormacmchale/G00262708McHaleCormac/blob/master/G00262708/images/lastCommitPic.PNG)
